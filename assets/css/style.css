@@ -23,7 +23,8 @@ a:focus-visible{outline:2px solid #7B78C9;outline-offset:3px;border-radius:6px}
   header > a:first-child{width:100%;justify-content:center}
   header nav{order:2;width:100%;justify-content:center;gap:22px !important}
   header > div{display:none !important}
-  #inicio{padding-top:48px !important}
+  #inicio{padding-top:20px !important;gap:22px !important}
+  #inicio > a:first-child{display:none !important}
 }
 /* Efecto de escritura del título */
 #titulo .ch{opacity:0}
@@ -36,7 +37,7 @@ a:focus-visible{outline:2px solid #7B78C9;outline-offset:3px;border-radius:6px}
 @media (max-width: 720px){
   #titulo .etiqueta-dato{white-space:normal !important;width:min(78vw,340px);font-size:12px !important}
 }
-@media (max-width: 720px){ #titulo{margin-top:64px !important} }
+@media (max-width: 720px){ #titulo{margin-top:48px !important} }
 @media (max-width:480px){.marca-sub{font-size:13px !important}}
 @media (max-width:380px){.marca-sub{font-size:12px !important}}
 .solo-movil{display:none !important}
