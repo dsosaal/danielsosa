@@ -43,7 +43,6 @@ a:focus-visible{outline:2px solid #7B78C9;outline-offset:3px;border-radius:6px}
 @media (max-width: 720px){
   .solo-movil{display:inline-block !important}
   .ventana-demo,.solo-escritorio{display:none !important}
-  #proyectos{padding-bottom:72px !important}
 }
 .solo-movil-flex{display:none !important}
 @media (max-width: 720px){
@@ -52,7 +51,10 @@ a:focus-visible{outline:2px solid #7B78C9;outline-offset:3px;border-radius:6px}
   .carrusel::-webkit-scrollbar{display:none}
   .carrusel>*{flex:0 0 80% !important;max-width:none !important;scroll-snap-align:start;min-width:0}
   .desliza{display:block !important}
-  section:not(#inicio):not(#proyectos) > div{padding-top:64px !important;padding-bottom:72px !important}
+  section:not(#inicio):not(#proyectos) > div{padding-top:48px !important;padding-bottom:48px !important}
+  #inicio{padding-bottom:92px !important}
+  #proyectos{padding-bottom:48px !important}
+  #proyectos > div:first-child{margin-bottom:0 !important}
   .carrusel article > div{flex-wrap:wrap}
   .carrusel article > div > span:first-child{font-size:36px !important}
 }
