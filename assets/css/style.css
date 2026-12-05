@@ -57,3 +57,5 @@ a:focus-visible{outline:2px solid #7B78C9;outline-offset:3px;border-radius:6px}
   .carrusel article > div > span:first-child{font-size:36px !important}
 }
 .desliza{display:none;font-size:13px;color:#9A97A8;margin:0 0 -4px}
+.carrusel.asoma > *{animation:asoma 1.2s cubic-bezier(.4,0,.2,1)}
+@keyframes asoma{0%,100%{transform:none}35%{transform:translateX(-56px)}60%{transform:translateX(-56px)}}
