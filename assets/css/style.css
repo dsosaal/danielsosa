@@ -22,9 +22,8 @@ a:focus-visible{outline:2px solid #7B78C9;outline-offset:3px;border-radius:6px}
   header{justify-content:center !important;gap:14px !important}
   header > a:first-child{width:100%;justify-content:center}
   header nav{order:2;width:100%;justify-content:center;gap:22px !important}
-  header > div{order:3;width:100%;flex-direction:column;align-items:center;gap:10px !important;margin-top:18px}
-  #inicio{padding-top:24px !important}
-  header > div a{width:240px;text-align:center;padding:12px 20px !important}
+  header > div{display:none !important}
+  #inicio{padding-top:48px !important}
 }
 /* Efecto de escritura del título */
 #titulo .ch{opacity:0}
