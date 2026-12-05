@@ -1,0 +1,31 @@
+/* Daniel Sosa · Analítica de negocios
+   Colores y tipografías del brandbook: fondo #0B0A12 / #000000, superficie #16141F,
+   línea #2A2738, texto #F5F4FA, gris #9A97A8, lavanda #CCC9DC, índigo #7B78C9. */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#000}
+a{color:#F5F4FA;text-decoration:none}a:hover{color:#CCC9DC}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes widen{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes draw{from{opacity:0;transform:scale(1.08)}to{opacity:1;transform:none}}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.fade{animation:fade .6s ease both}
+.grow{transform-origin:bottom;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+.widen{transform-origin:left;animation:widen .9s cubic-bezier(.2,.7,.2,1) both}
+.draw{animation:draw .5s ease both}
+@media (prefers-reduced-motion:reduce){.rise,.fade,.grow,.widen,.draw{animation:none}}
+img{max-width:100%}
+a:focus-visible{outline:2px solid #7B78C9;outline-offset:3px;border-radius:6px}
+@media (max-width: 720px){
+  header nav{order:3;width:100%;justify-content:center}
+}
+/* Efecto de escritura del título */
+#titulo .ch{opacity:0}
+#titulo .ch.on{opacity:1}
+#titulo .cursor{position:absolute;width:4px;border-radius:2px;background:#7B78C9;animation:parpadeo 1s steps(1) infinite;pointer-events:none}
+#titulo .cursor.fin{animation:none;opacity:0;transition:opacity .4s}
+@keyframes parpadeo{50%{opacity:0}}
+#titulo [data-type]{transition:border-color .5s}
+#titulo.escribiendo [data-type]{border-bottom-color:transparent !important}
