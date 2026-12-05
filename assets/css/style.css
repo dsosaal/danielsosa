@@ -45,3 +45,15 @@ a:focus-visible{outline:2px solid #7B78C9;outline-offset:3px;border-radius:6px}
   .ventana-demo,.solo-escritorio{display:none !important}
   #proyectos{padding-bottom:72px !important}
 }
+.solo-movil-flex{display:none !important}
+@media (max-width: 720px){
+  .solo-movil-flex{display:flex !important}
+  .carrusel{display:flex !important;flex-wrap:nowrap !important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px !important;margin-left:-32px !important;margin-right:-32px !important;padding:4px 32px 10px !important;scroll-padding:0 32px;scrollbar-width:none;text-align:left}
+  .carrusel::-webkit-scrollbar{display:none}
+  .carrusel>*{flex:0 0 80% !important;max-width:none !important;scroll-snap-align:start;min-width:0}
+  .desliza{display:block !important}
+  section:not(#inicio):not(#proyectos) > div{padding-top:64px !important;padding-bottom:72px !important}
+  .carrusel article > div{flex-wrap:wrap}
+  .carrusel article > div > span:first-child{font-size:36px !important}
+}
+.desliza{display:none;font-size:13px;color:#9A97A8;margin:0 0 -4px}
