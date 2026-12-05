@@ -39,3 +39,9 @@ a:focus-visible{outline:2px solid #7B78C9;outline-offset:3px;border-radius:6px}
 @media (max-width: 720px){ #titulo{margin-top:64px !important} }
 @media (max-width:480px){.marca-sub{font-size:13px !important}}
 @media (max-width:380px){.marca-sub{font-size:12px !important}}
+.solo-movil{display:none !important}
+@media (max-width: 720px){
+  .solo-movil{display:inline-block !important}
+  .ventana-demo,.solo-escritorio{display:none !important}
+  #proyectos{padding-bottom:72px !important}
+}
