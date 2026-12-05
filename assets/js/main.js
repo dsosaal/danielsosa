@@ -69,3 +69,24 @@
     if (i > 0) colocar(letras[Math.min(i, letras.length) - 1], true);
   });
 })();
+
+/* Carruseles en celular: un pequeño vaivén la primera vez que se ven,
+   para indicar que se pueden deslizar. */
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var movil = window.matchMedia('(max-width: 720px)');
+  var obs = new IntersectionObserver(function (entradas) {
+    entradas.forEach(function (e) {
+      if (!e.isIntersecting || !movil.matches) return;
+      var c = e.target;
+      obs.unobserve(c);
+      if (c.scrollWidth <= c.clientWidth + 4 || c.scrollLeft > 0) return;
+      setTimeout(function () {
+        c.classList.add('asoma');
+        setTimeout(function () { c.classList.remove('asoma'); }, 1300);
+      }, 300);
+    });
+  }, { threshold: 0.6 });
+  document.querySelectorAll('.carrusel').forEach(function (c) { obs.observe(c); });
+})();
