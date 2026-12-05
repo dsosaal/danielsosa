@@ -1,436 +1,265 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daniel Sosa Alamillo</title>
-
-    <!--========== Swiper CSS ==========-->
-    <link rel="stylesheet" href="./assets/css/swiper-bundle.min.css">
-
-    <!--========== Main style sheet ==========-->
-    <link rel="stylesheet" href="./assets/css/style.css">
-
-    <!--========== Remixicon ==========-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css">
-
-    <!--========== ScrollReveal JS ==========-->
-    <script src="https://unpkg.com/scrollreveal@4.0.0/dist/scrollreveal.min.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daniel Sosa · Estrategia y analítica para negocios</title>
+  <meta name="description" content="Te ayudo a definir objetivos claros para tu negocio, convertirlos en un plan de trabajo y alcanzarlos con datos. Tijuana, B.C.">
+  <meta property="og:title" content="Daniel Sosa · Estrategia y analítica para negocios">
+  <meta property="og:description" content="Objetivos claros, un plan de trabajo y datos para lograrlo.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;500&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-
-    <!--========== Customized cursor ==========-->
-
-    <!--========== To top button with scroll indicator bar ==========-->
-    <div class="to-top-btn">
-        <a href="#home"><span>To top</span></a>
-        <div class="scroll-indicator-bar">
-
-        </div>
-    </div>
-
-    <!--========== Header ==========-->
-    <header class="sue-header">
-        <div class="sue-container">
-            <div class="inner">
-                <div class="sue-logo">
-                    <a href="#"><span>Daniel Sosa</span></a>
-                </div>
-                <div class="header-btns">
-                    <div class="sue-main-btn border-btn lets-talk-btn">
-                        <a href="#contact">Hablemos</a>
-                    </div>
-                    <a href="#contact" class="lets-talk-icon"><i class="ri-chat-1-fill"></i></a>
-                    <div class="theme-btn">
-                        <i class="ri-sun-fill sun-icon"></i>
-                        <i class="ri-moon-fill moon-icon"></i>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <!--========== Bottom navigation menu ==========-->
-    <div class="bottom-nav-container">
-        <div class="bottom-nav">
-            <div class="bottom-nav-inner">
-                <i class="ri-arrow-left-down-line menu-hide-btn"></i>
-                <ul class="menu">
-                    <li class="menu-item"><a href="#home" class="current"><i class="ri-home-4-line"></i><span>Home</span></a></li>
-                    <li class="menu-item"><a href="#about"><i class="ri-user-line"></i><span>About</span></a></li>
-                    <li class="menu-item"><a href="#resume"><i class="ri-quote-text"></i><span>Portfolio</span></a></li>
-                </ul>
-            </div>
-        </div>
-        <div class="menu-show-btn">
-            <div class="bar-01"></div>
-            <div class="bar-02"></div>
-        </div>
-    </div>
-
-    <!--========== Home ==========-->
-    <section class="sue-section nav-menu-section" id="home">
-        <div class="sue-container home-container">
-            <div class="sue-wrapper">
-                <div class="home-social">
-                    <span>Follow On</span>
-                    <div class="social-line"></div>
-                    <ul class="social-icons">
-                        <li><a href="https://www.linkedin.com/in/danielsosaal/" target="_blank"><i class="ri-linkedin-fill"></i></a></li>
-                        <li><a href="https://github.com/dsosaal" target="_blank"><i class="ri-github-fill"></i></a></li>
-                        <li><a href="https://www.instagram.com/danielsosa.al/"><i class="ri-instagram-line"></i></a></li>
-                    </ul>
-                </div>
-                <div class="avatar-container">
-                    <div class="sue-main-btn fill-btn hire-btn-01">
-                        <a href="">Contacto <i class="ri-user-follow-line"></i></a>
-                    </div>
-                    <div class="avatar-img">
-                        <img src="assets/images/dsProfile.jpg" alt="">
-                    </div>
-                    <div class="avatar-info">
-                        <div class="text-content">
-                            <h4 class="hello-text">Hola, soy</h4>
-                            <h1 class="my-name">Daniel Sosa</h1>
-                            <p class="what-i-do">Business Intelligence Analyst</p>
-                        </div>
-                        <div class="sue-main-btn fill-btn hire-btn-02">
-                            <a href="">Contacto <i class="ri-user-follow-line"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <a href="#about" class="home-scroll-btn">
-                    <i class="ri-mouse-line"></i>
-                    <div>Scroll Down</div>
-                    <i class="ri-arrow-down-s-line arrow-icon"></i>
-                </a>
-            </div>
-        </div>
-    </section>
-
-
-    <!--========== About Me ==========-->
-    <section class="sue-section nav-menu-section" id="about">
-        <div class="sue-container sue-sub-container">
-            <div class="sue-wrapper">
-                <div class="section-title about-title">
-                    <h3>¿Cómo puedo ayudarte?</h3>
-                    <p>Convierto los datos de tu negocio en información útil para que tomes mejores decisiones.</p>
-                </div>
-
-                <div class="about-process-carousel swiper about-swiper">
-
-                    <div class="swiper-wrapper">
-
-                        <!-- STEP 1 -->
-                        <div class="swiper-slide process-slide">
-                            <div class="process-icon">
-                                <i class="ri-database-2-line"></i>
-                            </div>
-                            <h4>Te ayudo a entender tus datos</h4>
-                            <p class="process-visual highlight">
-                                información dispersa • múltiples fuentes • poca claridad
-                            </p>
-                        </div>
-
-                        <!-- STEP 2 -->
-                        <div class="swiper-slide process-slide">
-                            <div class="process-icon">
-                                <i class="ri-node-tree"></i>
-                            </div>
-                            <h4>Doy estructura a la información</h4>
-                            <p class="process-visual highlight">
-                                datos conectados • consistentes • listos para análisis
-                            </p>
-                        </div>
-
-                        <!-- STEP 3 -->
-                        <div class="swiper-slide process-slide">
-                            <div class="process-icon">
-                                <i class="ri-search-eye-line"></i>
-                            </div>
-                            <h4>Identifico lo que realmente importa</h4>
-                            <p class="process-visual highlight">
-                                patrones • riesgos • oportunidades
-                            </p>
-                        </div>
-
-                        <!-- STEP 4 -->
-                        <div class="swiper-slide process-slide">
-                            <div class="process-icon">
-                                <i class="ri-line-chart-line"></i>
-                            </div>
-                            <h4>Traduzco los datos en decisiones</h4>
-                            <p class="process-visual highlight">
-                                claridad • métricas clave • acciones concretas
-                            </p>
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <div class="section-content">
-                    <div class="about-img">
-                        <!-- <img src="assets/images/danCima.jpg" alt=""> -->
-                    </div>
-                    
-                </div>
-            </div>
-        </div>
-
-
-
-    </section>
-
-
-    <!--========== Portfolio ==========-->
-    <section class="sue-section nav-menu-section" id="resume">
-        <div class="sue-container sue-sub-container">
-            <div class="sue-wrapper">
-
-                <div class="section-title">
-                    <h3>Portafolio</h3>
-                   <!-- <p style="margin-bottom: 16px;">Análisis y visualización de datos.</p> -->
-
-                    <!-- 
-                    <!-- VIDEO -->
-                    <!-- <iframe width="100%" height="400" 
-                            src="https://www.youtube.com/embed/LDRZHNgpUtM" 
-                            title="ETL Process" 
-                            frameborder="0" 
-                            allowfullscreen>
-                    </iframe> -->
-                </div>
-
-                
-                <div class="resume-tabs">
-                   <!-- <a class="tab-btn active">
-                        <i class="ri-line-chart-line"></i>Proyectos
-                    </a>
-
-                    
-                    <a class="tab-btn"><i class="ri-bar-chart-2-line"></i>Data Engineering & Automation</a>
-                    <a class="tab-btn"><i class="ri-bubble-chart-line"></i>Data Science</a>
-                    <a class="tab-btn"><i class="ri-bubble-chart-line"></i>Skills</a>
-                    
-                </div>
-                -->
-
-                <div class="section-content">
-
-                    <!-- ===================== -->
-                    <!-- PROYECTO PRINCIPAL -->
-                    <!-- ===================== -->
-                    <div class="project-showcase">
-
-                         <!-- TEXTO -->
-                        <div class="project-info">
-                            <h4>Análisis de ventas y rentabilidad</h4>
-                                                        <p>
-                                Dashboard interactivo para analizar el comportamiento de ventas,
-                                márgenes y detectar oportunidades de mejora en la rentabilidad del negocio.
-                            </p>
-
-                        <!-- DASHBOARD -->
-                        <div class="project-embed">
-                            <iframe 
-                                src="https://app.powerbi.com/view?r=eyJrIjoiNjE0YWJjZjUtNjExOS00MjZmLWEzZDAtZjI5MmYzZDNmMjMyIiwidCI6IjBkMDI4NDBkLWNkOGMtNGMxZi04MWM4LTkzMmUwZDVmZmYwZCJ9"
-                                frameborder="0"
-                                allowFullScreen="true">
-                            </iframe>
-                        </div>
-
-                       <div class="project-link" style="margin-top: 25px;">
-    <a href="https://app.powerbi.com/view?r=eyJrIjoiNjE0YWJjZjUtNjExOS00MjZmLWEzZDAtZjI5MmYzZDNmMjMyIiwidCI6IjBkMDI4NDBkLWNkOGMtNGMxZi04MWM4LTkzMmUwZDVmZmYwZCJ9" 
-       target="_blank">
-       Ver en Power BI <i class="ri-external-link-line"></i>
+<div style="background: #000000; color: #F5F4FA; font-family: Inter, system-ui, sans-serif; min-width: 0">
+  <header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; max-width: 1280px; margin: 0 auto; padding: 22px 32px; box-sizing: border-box">
+    <a href="#inicio" style="display: flex; align-items: center; gap: 10px; font-family: 'Spline Sans', Inter, sans-serif; font-weight: 500; font-size: 20px; letter-spacing: -0.02em">
+      <span style="width: 22px; height: 22px; border-radius: 50%; background: #7B78C9; display: inline-block"></span>Daniel Sosa
     </a>
+    <nav aria-label="Secciones" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px">
+      <a href="#proyectos" style="color: #9A97A8">Proyectos</a>
+      <a href="#como-trabajo" style="color: #9A97A8">Cómo trabajo</a>
+      <a href="#contacto" style="color: #9A97A8">Contacto</a>
+    </nav>
+    <div style="display: flex; gap: 10px; flex-wrap: wrap">
+      <a href="mailto:sosaalamillodaniel@gmail.com" style="padding: 11px 20px; border: 1px solid #2A2738; border-radius: 999px; font-size: 15px; font-weight: 500">Escríbeme</a>
+      <a href="#contacto" style="padding: 11px 20px; background: #F5F4FA; color: #0B0A12; border-radius: 999px; font-size: 15px; font-weight: 500">Agenda una llamada</a>
+    </div>
+  </header>
+  <section id="inicio" style="max-width: 1280px; margin: 0 auto; padding: 96px 32px 72px; box-sizing: border-box; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 28px">
+    <a href="#proyectos" class="rise" style="display: inline-flex; align-items: center; gap: 10px; font-size: 15px; color: #CCC9DC">
+      <span style="padding: 4px 12px; border: 1px solid #2A2738; border-radius: 999px; color: #F5F4FA; font-size: 13px">Nuevo</span>Caso Café Brisa <span aria-hidden="true">→</span>
+    </a>
+    <h1 style="margin: 0; font-family: 'Spline Sans', Inter, sans-serif; font-weight: 500; font-size: clamp(48px, 7.4vw, 104px); line-height: 1; letter-spacing: -0.05em; max-width: 1100px">
+      <span style="display: inline-block; position: relative; padding: 0 10px" class="rise">
+        <span>Datos claros</span>
+        <span class="draw" aria-hidden="true" style="position: absolute; inset: -4px 0; border: 1.5px solid #7B78C9; animation-delay: 1.1s">
+          <span style="position: absolute; left: -4px; top: -4px; width: 7px; height: 7px; background: #000; border: 1.5px solid #7B78C9"></span>
+          <span style="position: absolute; right: -4px; top: -4px; width: 7px; height: 7px; background: #000; border: 1.5px solid #7B78C9"></span>
+          <span style="position: absolute; left: -4px; bottom: -4px; width: 7px; height: 7px; background: #000; border: 1.5px solid #7B78C9"></span>
+          <span style="position: absolute; right: -4px; bottom: -4px; width: 7px; height: 7px; background: #000; border: 1.5px solid #7B78C9"></span>
+          <span style="position: absolute; left: -2px; top: -34px; padding: 4px 10px; background: #7B78C9; color: #0B0A12; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.04em; line-height: 1.3; border-radius: 4px; white-space: nowrap">Dato clave · 126,208 tickets</span>
+        </span>
+      </span>
+      <span class="rise" style="color: #9A97A8; animation-delay: .15s; display: inline-block">para</span><br>
+      <span class="rise" style="display: inline-block; border-bottom: 3px solid #2A2738; animation-delay: .3s">decisiones</span>
+      <span class="rise" style="color: #9A97A8; display: inline-block; animation-delay: .45s">inteligentes</span>
+    </h1>
+    <p class="rise" style="margin: 0; font-size: 19px; line-height: 1.55; color: #CCC9DC; max-width: 620px; animation-delay: .6s">Te ayudo a definir objetivos claros para tu negocio, convertirlos en un plan de trabajo y alcanzarlos con datos. Con indicadores que muestran tu avance y acompañamiento en cada decisión.</p>
+    <div class="rise" style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; animation-delay: .75s">
+      <a href="#como-trabajo" style="padding: 16px 28px; background: #F5F4FA; color: #0B0A12; border-radius: 999px; font-size: 17px; font-weight: 500">Ver cómo trabajo</a>
+      <a href="https://wa.me/[TU-NUMERO]" style="padding: 16px 28px; border: 1px solid #2A2738; border-radius: 999px; font-size: 17px; font-weight: 500">Hablemos por WhatsApp</a>
+    </div>
+  </section>
+  <section aria-label="Caso Café Brisa" style="max-width: 1280px; margin: 0 auto; padding: 0 32px 120px; box-sizing: border-box">
+    <div class="rise" style="animation-delay: 1s; background: #16141F; border: 1px solid #2A2738; border-radius: 16px; overflow: hidden; box-shadow: 0 40px 120px rgba(123,120,201,0.18)">
+      <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 18px; border-bottom: 1px solid #2A2738">
+        <div style="display: flex; align-items: center; gap: 14px">
+          <span style="font-family: 'Spline Sans', Inter, sans-serif; font-weight: 500; font-size: 15px">café-brisa</span>
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9A97A8; letter-spacing: 0.04em">NOVIEMBRE 2026</span>
+        </div>
+        <div style="display: flex; gap: 4px; font-size: 13px">
+          <span style="padding: 6px 12px; border-radius: 8px; background: #211E2E">Resumen</span>
+          <span style="padding: 6px 12px; color: #9A97A8">Metas</span>
+          <span style="padding: 6px 12px; color: #9A97A8">Menú</span>
+          <span style="padding: 6px 12px; color: #9A97A8">Baristas</span>
+        </div>
+        <span style="padding: 6px 14px; border-radius: 999px; background: #211E2E; font-size: 13px">Compartir</span>
+      </div>
+      <div style="display: flex; flex-wrap: wrap">
+        <div style="flex: 1 1 300px; max-width: 380px; border-right: 1px solid #2A2738; padding: 22px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px; min-height: 520px">
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #9A97A8">HALLAZGOS</div>
+          <div class="fade" style="animation-delay: 1.6s; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #CCC9DC">Analizando 126,208 tickets…</div>
+          <div class="rise" style="animation-delay: 2.3s; background: #211E2E; border-radius: 10px; padding: 14px; font-size: 14px; line-height: 1.45">
+            <div style="color: #7B78C9; font-weight: 500; font-size: 13px; margin-bottom: 4px">Precio</div>La leche de almendra se cobra por debajo de su costo.
+          </div>
+          <div class="rise" style="animation-delay: 2.9s; background: #211E2E; border-radius: 10px; padding: 14px; font-size: 14px; line-height: 1.45">
+            <div style="color: #7B78C9; font-weight: 500; font-size: 13px; margin-bottom: 4px">Compras</div>La leche entera cuesta 12% más que con otro proveedor.
+          </div>
+          <div class="rise" style="animation-delay: 3.5s; background: #211E2E; border-radius: 10px; padding: 14px; font-size: 14px; line-height: 1.45">
+            <div style="color: #7B78C9; font-weight: 500; font-size: 13px; margin-bottom: 4px">Ventas</div>En la tarde, menos tickets llevan pan: de 32.7% a 30.1%.
+          </div>
+          <div style="margin-top: auto; border: 1px solid #2A2738; border-radius: 12px; padding: 12px 14px; font-size: 14px; color: #9A97A8">Cada hallazgo se convierte en una acción del plan.</div>
+        </div>
+        <div style="flex: 999 1 560px; min-width: 0; padding: 22px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px; background: #0B0A12">
+          <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px">
+            <div class="rise" style="animation-delay: 1.4s; background: #16141F; border: 1px solid #2A2738; border-radius: 12px; padding: 16px; min-width: 0">
+              <div style="font-size: 12px; letter-spacing: 0.1em; color: #9A97A8">VENTA DEL MES</div>
+              <div style="font-size: 26px; font-weight: 300; margin-top: 6px; font-variant-numeric: tabular-nums">$550,639</div>
+              <div style="font-size: 13px; color: #8FB89E; margin-top: 4px">▲ 5.0% vs 2025</div>
+            </div>
+            <div class="rise" style="animation-delay: 1.5s; background: #16141F; border: 1px solid #2A2738; border-radius: 12px; padding: 16px; min-width: 0">
+              <div style="font-size: 12px; letter-spacing: 0.1em; color: #9A97A8">UTILIDAD BRUTA</div>
+              <div style="font-size: 26px; font-weight: 300; margin-top: 6px; font-variant-numeric: tabular-nums">$348,029</div>
+              <div style="font-size: 13px; color: #9A97A8; margin-top: 4px">margen 63.2%</div>
+            </div>
+            <div class="rise" style="animation-delay: 1.6s; background: #16141F; border: 1px solid #2A2738; border-radius: 12px; padding: 16px; min-width: 0">
+              <div style="font-size: 12px; letter-spacing: 0.1em; color: #9A97A8">TICKETS</div>
+              <div style="font-size: 26px; font-weight: 300; margin-top: 6px; font-variant-numeric: tabular-nums">5,650</div>
+              <div style="font-size: 13px; color: #8FB89E; margin-top: 4px">▲ 4.9%</div>
+            </div>
+            <div class="rise" style="animation-delay: 1.7s; background: #16141F; border: 1px solid #2A2738; border-radius: 12px; padding: 16px; min-width: 0">
+              <div style="font-size: 12px; letter-spacing: 0.1em; color: #9A97A8">TICKET PROMEDIO</div>
+              <div style="font-size: 26px; font-weight: 300; margin-top: 6px; font-variant-numeric: tabular-nums">$97</div>
+              <div style="font-size: 13px; color: #9A97A8; margin-top: 4px">igual que 2025</div>
+            </div>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px; flex: 1">
+            <div style="flex: 1 1 300px; background: #16141F; border: 1px solid #2A2738; border-radius: 12px; padding: 18px; min-width: 0">
+              <div style="font-size: 15px; font-weight: 500">Utilidad por ganar al año</div>
+              <div style="font-family: 'Spline Sans', Inter, sans-serif; font-size: 40px; font-weight: 500; letter-spacing: -0.03em; color: #7B78C9; margin: 6px 0 14px">$103,998</div>
+              <div style="display: flex; flex-direction: column; gap: 10px; font-size: 13px">
+                <div><div style="display: flex; justify-content: space-between"><span>Sobrecosto en insumos</span><span>$35,989</span></div><div style="height: 6px; background: #211E2E; border-radius: 4px; margin-top: 5px"><div class="widen" style="animation-delay: 2s; width: 100%; height: 6px; background: #7B78C9; border-radius: 4px"></div></div></div>
+                <div><div style="display: flex; justify-content: space-between"><span>Precio de extras</span><span>$27,224</span></div><div style="height: 6px; background: #211E2E; border-radius: 4px; margin-top: 5px"><div class="widen" style="animation-delay: 2.15s; width: 76%; height: 6px; background: #7B78C9; border-radius: 4px"></div></div></div>
+                <div><div style="display: flex; justify-content: space-between"><span>Cambio de tamaño</span><span>$16,535</span></div><div style="height: 6px; background: #211E2E; border-radius: 4px; margin-top: 5px"><div class="widen" style="animation-delay: 2.3s; width: 46%; height: 6px; background: #7B78C9; border-radius: 4px"></div></div></div>
+                <div><div style="display: flex; justify-content: space-between"><span>Pan en la tarde</span><span>$14,063</span></div><div style="height: 6px; background: #211E2E; border-radius: 4px; margin-top: 5px"><div class="widen" style="animation-delay: 2.45s; width: 39%; height: 6px; background: #7B78C9; border-radius: 4px"></div></div></div>
+                <div><div style="display: flex; justify-content: space-between"><span>Pedido de pan ajustado</span><span>$10,187</span></div><div style="height: 6px; background: #211E2E; border-radius: 4px; margin-top: 5px"><div class="widen" style="animation-delay: 2.6s; width: 28%; height: 6px; background: #7B78C9; border-radius: 4px"></div></div></div>
+              </div>
+            </div>
+            <div style="flex: 1 1 320px; background: #16141F; border: 1px solid #2A2738; border-radius: 12px; padding: 18px; min-width: 0; display: flex; flex-direction: column">
+              <div style="font-size: 15px; font-weight: 500">Venta mensual</div>
+              <div style="font-size: 13px; color: #9A97A8; margin-top: 2px">Dic 2025 a nov 2026</div>
+              <div style="display: flex; align-items: flex-end; gap: 6px; height: 170px; margin-top: auto; padding-top: 20px">
+                <div class="grow" style="flex: 1; height: 137px; background: #3B3650; border-radius: 4px 4px 0 0; animation-delay: 1.8s"></div>
+                <div class="grow" style="flex: 1; height: 83px; background: #3B3650; border-radius: 4px 4px 0 0; animation-delay: 1.85s"></div>
+                <div class="grow" style="flex: 1; height: 59px; background: #3B3650; border-radius: 4px 4px 0 0; animation-delay: 1.9s"></div>
+                <div class="grow" style="flex: 1; height: 107px; background: #3B3650; border-radius: 4px 4px 0 0; animation-delay: 1.95s"></div>
+                <div class="grow" style="flex: 1; height: 95px; background: #3B3650; border-radius: 4px 4px 0 0; animation-delay: 2s"></div>
+                <div class="grow" style="flex: 1; height: 112px; background: #3B3650; border-radius: 4px 4px 0 0; animation-delay: 2.05s"></div>
+                <div class="grow" style="flex: 1; height: 81px; background: #3B3650; border-radius: 4px 4px 0 0; animation-delay: 2.1s"></div>
+                <div class="grow" style="flex: 1; height: 88px; background: #3B3650; border-radius: 4px 4px 0 0; animation-delay: 2.15s"></div>
+                <div class="grow" style="flex: 1; height: 95px; background: #3B3650; border-radius: 4px 4px 0 0; animation-delay: 2.2s"></div>
+                <div class="grow" style="flex: 1; height: 90px; background: #3B3650; border-radius: 4px 4px 0 0; animation-delay: 2.25s"></div>
+                <div class="grow" style="flex: 1; height: 123px; background: #3B3650; border-radius: 4px 4px 0 0; animation-delay: 2.3s"></div>
+                <div class="grow" style="flex: 1; height: 110px; background: #7B78C9; border-radius: 4px 4px 0 0; animation-delay: 2.35s"></div>
+              </div>
+              <div style="display: flex; justify-content: space-between; font-size: 12px; color: #9A97A8; margin-top: 8px"><span>Dic</span><span>Nov</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 18px; font-size: 15px; color: #9A97A8">
+      <span>Café Brisa · caso de ejemplo con datos ficticios</span>
+      <a href="https://claude.ai/artifact/JPNuaPHexN7L2T2n7FVyNV" style="color: #F5F4FA">Ver demo en vivo →</a>
+    </div>
+  </section>
+  <section style="background: #000000">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 40px 32px 140px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-end">
+      <h2 style="flex: 1 1 560px; margin: 0; font-family: 'Spline Sans', Inter, sans-serif; font-weight: 500; font-size: clamp(36px, 4.6vw, 64px); line-height: 1.02; letter-spacing: -0.04em">Saber qué medir <span style="color: #9A97A8">es el primer paso para lograr los objetivos de tu negocio.</span></h2>
+      <p style="flex: 1 1 360px; margin: 0; font-size: 18px; line-height: 1.6; color: #CCC9DC">El reto de la mayoría de los negocios no es tener datos, es saber qué hacer con ellos. Empezamos por definir tus objetivos, luego armamos un plan con acciones concretas y medimos cada paso para asegurar que se cumpla.</p>
+    </div>
+  </section>
+  <section style="background: #F5F4FA; color: #0B0A12">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 120px 32px; box-sizing: border-box">
+      <h2 style="margin: 0 0 56px; font-family: 'Spline Sans', Inter, sans-serif; font-weight: 500; font-size: clamp(36px, 4.6vw, 64px); line-height: 1.02; letter-spacing: -0.04em; max-width: 900px">¿Qué quieres lograr <span style="color: #5E5A70">este año?</span></h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+        <div style="background: #FFFFFF; border: 1px solid #DCD9E8; border-radius: 16px; padding: 28px">
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #4E4A9E">01 · CRECER</div>
+          <h3 style="margin: 18px 0 10px; font-family: 'Spline Sans', Inter, sans-serif; font-weight: 500; font-size: 24px; letter-spacing: -0.02em">Vender más</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5E5A70">Una meta realista y un plan semana a semana para alcanzarla.</p>
+        </div>
+        <div style="background: #FFFFFF; border: 1px solid #DCD9E8; border-radius: 16px; padding: 28px">
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #4E4A9E">02 · RENTABILIDAD</div>
+          <h3 style="margin: 18px 0 10px; font-family: 'Spline Sans', Inter, sans-serif; font-weight: 500; font-size: 24px; letter-spacing: -0.02em">Ganar más por cada venta</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5E5A70">Precios, márgenes y los productos que conviene impulsar.</p>
+        </div>
+        <div style="background: #FFFFFF; border: 1px solid #DCD9E8; border-radius: 16px; padding: 28px">
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #4E4A9E">03 · COSTOS</div>
+          <h3 style="margin: 18px 0 10px; font-family: 'Spline Sans', Inter, sans-serif; font-weight: 500; font-size: 24px; letter-spacing: -0.02em">Gastar mejor</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5E5A70">Proveedores, inventario y merma bajo control.</p>
+        </div>
+        <div style="background: #FFFFFF; border: 1px solid #DCD9E8; border-radius: 16px; padding: 28px">
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #4E4A9E">04 · EQUIPO</div>
+          <h3 style="margin: 18px 0 10px; font-family: 'Spline Sans', Inter, sans-serif; font-weight: 500; font-size: 24px; letter-spacing: -0.02em">Ordenar al equipo</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5E5A70">Metas por persona y un seguimiento claro para todos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="proyectos" style="background: #0B0A12">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 120px 32px; box-sizing: border-box">
+      <h2 style="margin: 0 0 56px; font-family: 'Spline Sans', Inter, sans-serif; font-weight: 500; font-size: clamp(36px, 4.6vw, 64px); line-height: 1.02; letter-spacing: -0.04em">Casos <span style="color: #9A97A8">de objetivo a plan.</span></h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+        <a href="https://claude.ai/artifact/6ZmAPn7iupY43it9BMEie7" style="display: flex; flex-direction: column; gap: 14px; background: #16141F; border: 1px solid #2A2738; border-radius: 16px; padding: 28px; color: #F5F4FA">
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #9A97A8">DEPÓSITO · 3 SUCURSALES</div>
+          <div style="font-family: 'Spline Sans', Inter, sans-serif; font-size: 56px; font-weight: 500; letter-spacing: -0.04em; color: #7B78C9; line-height: 1">$79 mil</div>
+          <div style="font-size: 16px; line-height: 1.5; color: #CCC9DC"><b style="color: #F5F4FA; font-weight: 500">Objetivo:</b> crecer 10% sin abrir otra sucursal. <b style="color: #F5F4FA; font-weight: 500">Hallazgo:</b> utilidad recuperable al año. <b style="color: #F5F4FA; font-weight: 500">Plan:</b> negociar con proveedores, controlar cancelaciones y evitar agotados.</div>
+          <div style="margin-top: auto; padding-top: 10px; font-size: 15px">Ver caso →</div>
+        </a>
+        <a href="https://claude.ai/artifact/JPNuaPHexN7L2T2n7FVyNV" style="display: flex; flex-direction: column; gap: 14px; background: #16141F; border: 1px solid #2A2738; border-radius: 16px; padding: 28px; color: #F5F4FA">
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #9A97A8">CAFETERÍA · CAFÉ BRISA</div>
+          <div style="font-family: 'Spline Sans', Inter, sans-serif; font-size: 56px; font-weight: 500; letter-spacing: -0.04em; color: #7B78C9; line-height: 1">$104 mil</div>
+          <div style="font-size: 16px; line-height: 1.5; color: #CCC9DC"><b style="color: #F5F4FA; font-weight: 500">Objetivo:</b> crecer 8% en el año. <b style="color: #F5F4FA; font-weight: 500">Hallazgo:</b> utilidad por ganar al año. <b style="color: #F5F4FA; font-weight: 500">Plan:</b> precio de extras, pedido de pan por día y combo de tarde.</div>
+          <div style="margin-top: auto; padding-top: 10px; font-size: 15px">Ver demo →</div>
+        </a>
+        <a href="https://app.powerbi.com/view?r=eyJrIjoiNjE0YWJjZjUtNjExOS00MjZmLWEzZDAtZjI5MmYzZDNmMjMyIiwidCI6IjBkMDI4NDBkLWNkOGMtNGMxZi04MWM4LTkzMmUwZDVmZmYwZCJ9" style="display: flex; flex-direction: column; gap: 14px; background: #16141F; border: 1px solid #2A2738; border-radius: 16px; padding: 28px; color: #F5F4FA">
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #9A97A8">POWER BI · VENTAS Y RENTABILIDAD</div>
+          <div style="font-family: 'Spline Sans', Inter, sans-serif; font-size: 56px; font-weight: 500; letter-spacing: -0.04em; color: #7B78C9; line-height: 1">Margen</div>
+          <div style="font-size: 16px; line-height: 1.5; color: #CCC9DC"><b style="color: #F5F4FA; font-weight: 500">Objetivo:</b> mejorar la rentabilidad. <b style="color: #F5F4FA; font-weight: 500">Hallazgo:</b> qué productos y clientes dejan menos margen. <b style="color: #F5F4FA; font-weight: 500">Plan:</b> ajustes de precio y mezcla de venta.</div>
+          <div style="margin-top: auto; padding-top: 10px; font-size: 15px">Ver demo →</div>
+        </a>
+      </div>
+    </div>
+  </section>
+  <section id="como-trabajo" style="background: #F5F4FA; color: #0B0A12">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 120px 32px; box-sizing: border-box">
+      <h2 style="margin: 0 0 56px; font-family: 'Spline Sans', Inter, sans-serif; font-weight: 500; font-size: clamp(36px, 4.6vw, 64px); line-height: 1.02; letter-spacing: -0.04em">Un método, <span style="color: #5E5A70">no solo números.</span></h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+        <div style="border-top: 2px solid #0B0A12; padding-top: 22px">
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #4E4A9E">PASO 1</div>
+          <h3 style="margin: 14px 0 8px; font-family: 'Spline Sans', Inter, sans-serif; font-weight: 500; font-size: 22px; letter-spacing: -0.02em">Objetivos claros</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5E5A70">Definimos juntos qué quieres lograr y en cuánto tiempo.</p>
+        </div>
+        <div style="border-top: 2px solid #0B0A12; padding-top: 22px">
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #4E4A9E">PASO 2</div>
+          <h3 style="margin: 14px 0 8px; font-family: 'Spline Sans', Inter, sans-serif; font-weight: 500; font-size: 22px; letter-spacing: -0.02em">Diagnóstico con datos</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5E5A70">Dónde estás hoy y qué te está frenando, con la información que tu negocio ya genera.</p>
+        </div>
+        <div style="border-top: 2px solid #0B0A12; padding-top: 22px">
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #4E4A9E">PASO 3</div>
+          <h3 style="margin: 14px 0 8px; font-family: 'Spline Sans', Inter, sans-serif; font-weight: 500; font-size: 22px; letter-spacing: -0.02em">Estrategia y plan de trabajo</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5E5A70">Acciones concretas, responsables y fechas.</p>
+        </div>
+        <div style="border-top: 2px solid #4E4A9E; padding-top: 22px">
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #4E4A9E">PASO 4</div>
+          <h3 style="margin: 14px 0 8px; font-family: 'Spline Sans', Inter, sans-serif; font-weight: 500; font-size: 22px; letter-spacing: -0.02em">Seguimiento</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5E5A70">Indicadores en línea del avance del plan y sesiones mensuales para ajustar el rumbo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section style="background: #0B0A12">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 120px 32px; box-sizing: border-box">
+      <h2 style="margin: 0 0 20px; font-family: 'Spline Sans', Inter, sans-serif; font-weight: 500; font-size: clamp(36px, 4.6vw, 64px); line-height: 1.02; letter-spacing: -0.04em">El método de las grandes empresas, <span style="color: #9A97A8">al alcance de tu negocio.</span></h2>
+      <p style="margin: 0 0 48px; font-size: 18px; line-height: 1.55; color: #CCC9DC; max-width: 640px">Las empresas líderes fijan metas y deciden con datos todos los días. ¿Por qué no el tuyo?</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px">
+        <div style="background: #16141F; border: 1px dashed #2A2738; border-radius: 16px; padding: 28px; min-height: 180px; color: #9A97A8; font-size: 16px; line-height: 1.5">[CASO 1: empresa, qué mide y qué logró, con su fuente]</div>
+        <div style="background: #16141F; border: 1px dashed #2A2738; border-radius: 16px; padding: 28px; min-height: 180px; color: #9A97A8; font-size: 16px; line-height: 1.5">[CASO 2: empresa, qué mide y qué logró, con su fuente]</div>
+        <div style="background: #16141F; border: 1px dashed #2A2738; border-radius: 16px; padding: 28px; min-height: 180px; color: #9A97A8; font-size: 16px; line-height: 1.5">[CASO 3: empresa, qué mide y qué logró, con su fuente]</div>
+      </div>
+    </div>
+  </section>
+  <section id="contacto" style="background: #000000">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 140px 32px 56px; box-sizing: border-box; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 28px">
+      <h2 style="margin: 0; font-family: 'Spline Sans', Inter, sans-serif; font-weight: 500; font-size: clamp(44px, 6.4vw, 92px); line-height: 1; letter-spacing: -0.05em">¿Hablamos de <span style="color: #9A97A8">tu negocio?</span></h2>
+      <p style="margin: 0; font-size: 19px; line-height: 1.55; color: #CCC9DC; max-width: 560px">Una llamada de 20 minutos para platicar qué quieres lograr y cómo podemos llegar ahí.</p>
+      <div style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: center">
+        <a href="https://wa.me/[TU-NUMERO]" style="padding: 16px 28px; background: #F5F4FA; color: #0B0A12; border-radius: 999px; font-size: 17px; font-weight: 500">WhatsApp</a>
+        <a href="mailto:sosaalamillodaniel@gmail.com" style="padding: 16px 28px; border: 1px solid #2A2738; border-radius: 999px; font-size: 17px; font-weight: 500">sosaalamillodaniel@gmail.com</a>
+        <a href="https://www.linkedin.com/in/danielsosaal/" style="padding: 16px 28px; border: 1px solid #2A2738; border-radius: 999px; font-size: 17px; font-weight: 500">LinkedIn</a>
+      </div>
+      <footer style="width: 100%; margin-top: 110px; padding-top: 28px; border-top: 1px solid #2A2738; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #9A97A8">
+        <span>© 2026 Daniel Sosa</span>
+        <span>Tijuana, B.C.</span>
+      </footer>
+    </div>
+  </section>
 </div>
-
-
-
-
-
-                           <!-- <a href="https://app.powerbi.com/view?r=eyJrIjoiNjE0YWJjZjUtNjExOS00MjZmLWEzZDAtZjI5MmYzZDNmMjMyIiwidCI6IjBkMDI4NDBkLWNkOGMtNGMxZi04MWM4LTkzMmUwZDVmZmYwZCJ9" 
-                            target="_blank" 
-                            class="sue-main-btn border-btn">
-                            <i class="ri-line-chart-line"></i> Abrir en Power BI
-                            </a> -->
-                        </div>
-
-                    </div>
-
-
-
-                    <!-- ===================== -->
-                    <!-- CONTENIDO COMENTADO -->
-                    <!-- ===================== -->
-
-                    <div class="resume-tab-content experience">
-                        <div class="resume-line"></div>
-                        <div class="resume-items">
-
-                            <div class="item item-left">
-                                <div class="info">
-                                    <i class="ri-circle-line"></i>
-                                    <div>
-                                        <!-- <h5>Customer Segmentation (RFM Analysis)</h5>
-                                        <p>Identify high-value vs. at-risk customers to personalize marketing efforts.</p> -->
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="item item-right">
-                                <div class="info">
-                                    <i class="ri-circle-line"></i>
-                                    <div>
-                                        <!-- <h5>Sales Forecasting</h5>
-                                        <p>Improve sales predictions by adding macroeconomic drivers.</p> -->
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="item item-left">
-                                <div class="info">
-                                    <i class="ri-circle-line"></i>
-                                    <div>
-                                        <!-- <h5>Inventory Optimization</h5>
-                                        <p>Reduce stockouts and overstocking by predicting demand.</p> -->
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="item item-right">
-                                <div class="info">
-                                    <i class="ri-circle-line"></i>
-                                    <div>
-                                        <!-- <h5>Logistics Route Optimization</h5>
-                                        <p>Minimize delivery times and fuel costs.</p> -->
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="item item-left">
-                                <div class="info">
-                                    <i class="ri-circle-line"></i>
-                                    <div>
-                                        <!-- <h5>Employee Productivity Analysis</h5>
-                                        <p>Identify bottlenecks in workflows.</p> -->
-                                    </div>
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-
-                    <div class="resume-tab-content personal-skills">
-                        <div class="skill-container">
-
-                            <div class="skill-card">
-                                <div class="skill-title">
-                                    <i class="ri-macbook-fill"></i>
-                                    <span>Technical Skills</span>
-                                </div>
-
-                                <div class="skill-categories">
-
-                                    <div class="skill">
-                                        <i class="ri-checkbox-circle-fill"></i>
-                                        <div class="skill-info">
-                                            <h5>Data Pipeline Development</h5>
-                                            <span>(Python, SQL, Bash, Git)</span>
-                                        </div>
-                                    </div>
-
-                                    <div class="skill">
-                                        <i class="ri-checkbox-circle-fill"></i>
-                                        <div class="skill-info">
-                                            <h5>Data Visualization</h5>
-                                            <span>(Power BI, Tableau, ggplot2)</span>
-                                        </div>
-                                    </div>
-
-                                    <div class="skill">
-                                        <i class="ri-checkbox-circle-fill"></i>
-                                        <div class="skill-info">
-                                            <h5>Statistical Analysis</h5>
-                                            <span>(R, Python, Excel)</span>
-                                        </div>
-                                    </div>
-
-                                    <div class="skill">
-                                        <i class="ri-checkbox-circle-fill"></i>
-                                        <div class="skill-info">
-                                            <h5>Database Management</h5>
-                                            <span>(PostgreSQL, MySQL)</span>
-                                        </div>
-                                    </div>
-
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-
-                            <div class="about-details">
-                        <div class="about-info">
-                            <h4 class="iam">Datos claros para decisiones inteligentes</h4>
-                        
-                            <p class="about-description">
-                            Muchos negocios tienen datos, pero <strong>no tienen claridad</strong>. No saben <strong>qué está fallando</strong>, <strong>dónde están perdiendo dinero</strong> o <strong>qué oportunidades están dejando pasar</strong>. <br><br>
-
-                            Te ayudo a <strong>entender qué está pasando realmente en tu operación</strong>. Organizo tu información, <strong>automatizo procesos</strong> y creo herramientas que te permiten <strong>ver tu negocio con claridad</strong>, detectar problemas y <strong>tomar decisiones con mayor certeza</strong>. <br><br>
-
-                            No se trata solo de ver números, sino de <strong>entender por qué están ocurriendo las cosas y qué hacer al respecto</strong>. El objetivo es <strong>generar acciones concretas que mejoren los resultados de tu negocio</strong>.
-                            </p>
-
-                        </div>
-                        
-                      <!--  <div class="about-buttons">
-                            <div class="sue-main-btn fill-btn">
-                                <a href="#">Contacto <i class="ri-user-follow-line"></i></a>
-                            </div>
-                           <!--   <div class="sue-main-btn border-btn">
-                               <a href="assets/pdf/Daniel_Sosa_Alamillo_Resume.pdf" download>Download CV</a>  
-                            </div> 
-                        </div> -->
-                    </div>
-    </section>
-
-
-    <!--========== Services ==========-->
-
-    <!--========== Portfolio ==========-->
-
-    <!--========== Contact Me ==========-->
-
-    <!--========== Footer ==========-->
-    <footer class="sue-footer">
-        <div class="sue-container">
-            <div class="inner">
-                <div class="sue-logo">
-                    <a href="#home"><span>Contacto</span></a>
-                </div>
-                <p>Tijuana, Baja California México, #23680, La Presa.</p>
-                <p>sosaalamillodaniel@gmail.com</p>
-                <p class="copy-right">© All rights reserved by <a href="">Daniel Sosa Alamillo</a></p>
-            </div>
-        </div>
-    </footer>
-
-    <!--========== Swiper JS ==========-->
-    <script src="assets/js/swiper-bundle.min.js"></script>
-
-    <!--========== EmailJS ==========-->
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-
-    <!--========== Main javascript ==========-->
-    <script src="assets/js/main.js" defer></script>
-
 </body>
 </html>
